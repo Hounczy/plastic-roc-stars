@@ -1,0 +1,19 @@
+{
+    "selected_features": [
+        "speed_krpm",
+        "power_w",
+        "delta_p",
+        "power_n3",
+        "power_pressure"
+    ],
+    "reference": {
+        "max_depth": 10,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+    },
+    "scratch": {
+        "max_depth": 11,
+        "min_samples_split": 4,
+        "min_samples_leaf": 2
+    }
+}

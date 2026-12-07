@@ -1,0 +1,9 @@
+features,additional_features,n_features,train_rmse,rmse,rmse_std
+"['speed_krpm', 'power_w', 'delta_p', 'power_n3', 'power_pressure']",power_n3 + power_pressure,5,0.11907464969953521,1.483497863179447,0.06461011478347854
+"['speed_krpm', 'power_w', 'delta_p', 'power_n3', 'pressure_n2', 'power_pressure']",power_n3 + pressure_n2 + power_pressure,6,0.1043516158106725,1.5154592529083246,0.06601286513718002
+"['speed_krpm', 'power_w', 'delta_p', 'pressure_n2', 'power_pressure']",pressure_n2 + power_pressure,5,0.09318160907846346,1.6678350155461685,0.058897276918714415
+"['speed_krpm', 'power_w', 'delta_p', 'power_pressure']",power_pressure,4,0.1491820058719588,1.6731234051943367,0.1499272194906477
+"['speed_krpm', 'power_w', 'delta_p', 'power_n3', 'pressure_n2']",power_n3 + pressure_n2,5,0.07434657602972967,2.4053537944979757,0.5752661593890772
+"['speed_krpm', 'power_w', 'delta_p']",None,3,0.21527775897537754,2.7491613608995316,0.17928924461586557
+"['speed_krpm', 'power_w', 'delta_p', 'pressure_n2']",pressure_n2,4,0.3123282354228235,3.087544772161693,0.1664805623945886
+"['speed_krpm', 'power_w', 'delta_p', 'power_n3']",power_n3,4,0.20355264645411877,3.77782265393071,1.1255747731492283

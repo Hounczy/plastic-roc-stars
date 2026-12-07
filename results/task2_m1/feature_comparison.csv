@@ -1,0 +1,5 @@
+Model,Features,CV RMSE
+Scikit-learn,3,2.7491613608995316
+Scikit-learn,5,1.4529569306059404
+From scratch,3,2.9390585186719362
+From scratch,5,1.4644582194278644

@@ -1,0 +1,5 @@
+max_depth,min_samples_split,min_samples_leaf,predictions_match,max_difference
+1,2,1,True,1.0658141036401503e-14
+3,2,1,True,1.4210854715202004e-14
+5,4,2,True,7.105427357601002e-15
+11,2,1,True,1.7763568394002505e-15
