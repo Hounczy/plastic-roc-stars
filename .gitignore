@@ -1,7 +1,7 @@
 .DS_Store
-MLProject2026.zip
-ProjectDescription2026_MachineLearning.pdf
+*.zip
 .vscode/
 .env
 __pycache__/
 data/ 
+*.pdf
